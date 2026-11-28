@@ -1,1 +1,219 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="ZEYDAL AI Personal - Kişisel yapay zekâ asistanın.">
+  <title>ZEYDAL AI Personal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-container">
+
+    <!-- SOL MENÜ -->
+    <aside class="sidebar" id="sidebar">
+
+      <div class="sidebar-header">
+        <a href="#" class="brand">
+          <div class="brand-logo">Z</div>
+          <div class="brand-name">
+            <strong>ZEYDAL AI</strong>
+            <small>PERSONAL</small>
+          </div>
+        </a>
+
+        <button class="sidebar-close" id="closeSidebar" type="button">
+          ×
+        </button>
+      </div>
+
+      <button class="new-chat-btn" id="newChatBtn" type="button">
+        <span>＋</span>
+        Yeni sohbet
+      </button>
+
+      <div class="sidebar-section">
+        <div class="section-title">SOHBET GEÇMİŞİ</div>
+        <div class="chat-history" id="chatHistory">
+          <div class="history-empty">Henüz sohbet yok</div>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+
+        <button class="sidebar-action" id="devicesBtn" type="button">
+          <span>⌘</span>
+          Cihazlarım
+        </button>
+
+        <button class="sidebar-action" id="settingsBtn" type="button">
+          <span>⚙</span>
+          Ayarlar
+        </button>
+
+        <button class="sidebar-action" id="profileBtn" type="button">
+          <span>◉</span>
+          Profilim
+        </button>
+
+        <div class="sidebar-footer">
+          <div class="footer-logo">Z</div>
+          <div>
+            <strong>ZEYDAL AI PERSONAL</strong>
+            <small>Kişisel asistanın</small>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+
+    <!-- ANA EKRAN -->
+    <main class="main-content">
+
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" type="button">
+          ☰
+        </button>
+
+        <div class="topbar-title">
+          <span class="status-dot"></span>
+          ZEYDAL AI Personal
+        </div>
+
+        <div class="topbar-right">
+          <span class="private-label">ÖZEL ASİSTAN</span>
+        </div>
+      </header>
+
+      <!-- SOHBET ALANI -->
+      <section class="chat-area">
+
+        <!-- KARŞILAMA -->
+        <div class="welcome-screen" id="welcomeScreen">
+
+          <div class="welcome-logo">
+            <span>Z</span>
+          </div>
+
+          <div class="welcome-label">
+            <span class="status-dot"></span>
+            KİŞİSEL ASİSTANIN HAZIR
+          </div>
+
+          <h1>Hoş geldin.</h1>
+
+          <h2>Bugün sana nasıl yardımcı olabilirim?</h2>
+
+          <p class="welcome-description">
+            Sorularını cevaplayabilir, fikirlerini geliştirebilir
+            ve kişisel işlerinde sana yardımcı olabilirim.
+          </p>
+
+          <div class="suggestion-grid">
+
+            <button class="suggestion-card" type="button"
+              data-prompt="Bugünkü işlerimi planlamama yardımcı ol.">
+              <span class="suggestion-icon">◷</span>
+              <span>
+                <strong>Günümü planla</strong>
+                <small>Günlük görevlerini düzenle</small>
+              </span>
+            </button>
+
+            <button class="suggestion-card" type="button"
+              data-prompt="Bir konuda bana yardımcı ol.">
+              <span class="suggestion-icon">✦</span>
+              <span>
+                <strong>Yardım iste</strong>
+                <small>Sorularına birlikte çözüm bulalım</small>
+              </span>
+            </button>
+
+            <button class="suggestion-card" type="button"
+              data-prompt="Yeni bir proje fikri geliştirelim.">
+              <span class="suggestion-icon">◇</span>
+              <span>
+                <strong>Fikir geliştir</strong>
+                <small>Projelerini birlikte geliştirelim</small>
+              </span>
+            </button>
+
+            <button class="suggestion-card" type="button"
+              data-prompt="Bana teknoloji ve yazılım konusunda yardımcı ol.">
+              <span class="suggestion-icon">⌘</span>
+              <span>
+                <strong>Teknoloji</strong>
+                <small>Yazılım ve teknik destek</small>
+              </span>
+            </button>
+
+          </div>
+        </div>
+
+        <!-- MESAJLAR -->
+        <div class="messages-container" id="messages"></div>
+
+      </section>
+
+      <!-- MESAJ YAZMA -->
+      <footer class="composer-area">
+
+        <form class="chat-form" id="chatForm">
+
+          <textarea
+            id="messageInput"
+            placeholder="ZEYDAL AI Personal'a mesaj yaz..."
+            rows="1"
+            autocomplete="off"
+          ></textarea>
+
+          <div class="composer-toolbar">
+
+            <div class="composer-hint">
+              <span class="hint-indicator"></span>
+              Kişisel asistanın seni dinliyor.
+            </div>
+
+            <div class="composer-actions">
+
+              <button
+                class="voice-btn"
+                id="voiceBtn"
+                type="button"
+                title="Sesli giriş"
+                aria-label="Sesli giriş"
+              >
+                🎙
+              </button>
+
+              <button
+                class="send-btn"
+                id="sendBtn"
+                type="submit"
+                title="Mesaj gönder"
+                aria-label="Mesaj gönder"
+              >
+                ↑
+              </button>
+
+            </div>
+          </div>
+
+        </form>
+
+        <p class="disclaimer">
+          ZEYDAL AI Personal özel asistanındır. Önemli bilgileri kontrol et.
+        </p>
+
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
